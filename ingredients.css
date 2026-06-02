@@ -1,6 +1,10 @@
 @charset "UTF-8";
 /* CSS Document */
 
+.burger {
+ width: 480px;
+}
+
 .bun-top {
   margin: 0 auto;
   height: 70px;
